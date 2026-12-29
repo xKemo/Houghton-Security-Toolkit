@@ -2,6 +2,8 @@
 
 Nine small Python tools for detecting and investigating attacks, built by Dyllon Houghton. They use only the Python standard library, and most alerts are mapped to MITRE ATT&CK.
 
+![Mini SIEM showing seven open alerts, including two critical ones, from the sample logs](screenshots/siem-alerts.png)
+
 ![Main menu of the Houghton Security Toolkit, listing its nine tools](screenshots/menu.png)
 
 ## Example
