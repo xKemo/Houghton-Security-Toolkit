@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Created when the tools run. The EDR baseline lists programs on your own PC.
+siem.db
+edr_baseline.json
+*_iocs.csv
+
+# API keys
+.env

@@ -1,0 +1,12 @@
+SAMPLE THREAT REPORT (made up for testing)
+
+The attacker sent emails from billing@badsite[.]example with a link to
+hxxp://login.badsite[.]example/verify. The link downloaded invoice.exe, which
+then contacted 203.0.113.80 and 198[.]51[.]100[.]7, and later cdn.evil-updates[.]example.
+
+SHA-256: 6eec37dc218e42b63a407821db184ec4dafc70a69fefb21ddcf4576aa8360c50
+SHA-1:   e0dc0601d82ee9fc5fe431dd3c79143102e07af8
+MD5:     6E6246CEB41F35FB1E3CE7A20EAA991B
+
+The attacker also tried to use CVE-2021-44228.
+These should not be reported: 999.999.999.999 is not a real IP, notes.txt is a file.

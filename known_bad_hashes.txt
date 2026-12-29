@@ -1,0 +1,5 @@
+# One per line: hash, a space, then a description. MD5, SHA-1 and SHA-256 all work.
+44d88612fea8a8f36de82e1278abb02f EICAR antivirus test file (harmless)
+3395856ce81f2b7382dee72602f798b642f14140 EICAR antivirus test file (harmless)
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f EICAR antivirus test file (harmless)
+6eec37dc218e42b63a407821db184ec4dafc70a69fefb21ddcf4576aa8360c50 invoice.exe from sample_report.txt (made up)

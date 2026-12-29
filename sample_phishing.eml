@@ -1,0 +1,26 @@
+Return-Path: <bounce@mailer.badsite.example>
+Authentication-Results: mx.mycompany.example; spf=fail smtp.mailfrom=mailer.badsite.example; dkim=none; dmarc=fail header.from=examplebank.example
+From: "Example Bank Support" <support@examplebank.example>
+Reply-To: <helpdesk@badsite.example>
+To: alice@mycompany.example
+Subject: URGENT: unusual activity on your account
+Date: Sat, 26 Dec 2026 09:12:44 +0000
+Message-ID: <1001@mailer.badsite.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="SAMPLE"
+
+--SAMPLE
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>We noticed unusual activity. Please verify your account within 24 hours.</p>
+<p><a href="http://login.badsite.example/verify">https://www.examplebank.example/login</a></p>
+<p><a href="http://203.0.113.80/secure">Click here if the link does not work</a></p>
+</body></html>
+
+--SAMPLE
+Content-Type: application/octet-stream; name="Statement.pdf.js"
+Content-Disposition: attachment; filename="Statement.pdf.js"
+
+This is harmless sample text, not a real script.
+--SAMPLE--

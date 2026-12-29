@@ -1,0 +1,14 @@
+Return-Path: <bob@mycompany.example>
+Authentication-Results: mx.mycompany.example; spf=pass smtp.mailfrom=mycompany.example; dkim=pass header.d=mycompany.example; dmarc=pass header.from=mycompany.example
+From: "Bob Smith" <bob@mycompany.example>
+To: alice@mycompany.example
+Subject: Notes from Tuesday's meeting
+Date: Sat, 26 Dec 2026 10:30:00 +0000
+Message-ID: <1002@mycompany.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Hi Alice, the notes are here:</p>
+<p><a href="https://wiki.mycompany.example/notes">wiki.mycompany.example/notes</a></p>
+</body></html>

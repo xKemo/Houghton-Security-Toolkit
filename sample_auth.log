@@ -1,0 +1,39 @@
+Dec 26 08:01:12 web01 sshd[2100]: Accepted password for alice from 192.0.2.10 port 50000 ssh2
+Dec 26 08:30:05 web01 sshd[2101]: Failed password for bob from 192.0.2.22 port 50001 ssh2
+Dec 26 08:30:14 web01 sshd[2102]: Failed password for bob from 192.0.2.22 port 50002 ssh2
+Dec 26 08:30:27 web01 sshd[2103]: Accepted password for bob from 192.0.2.22 port 50003 ssh2
+Dec 26 09:14:02 web01 sshd[2104]: Failed password for root from 203.0.113.45 port 50004 ssh2
+Dec 26 09:14:06 web01 sshd[2105]: Failed password for invalid user admin from 203.0.113.45 port 50005 ssh2
+Dec 26 09:14:10 web01 sshd[2106]: Failed password for invalid user test from 203.0.113.45 port 50006 ssh2
+Dec 26 09:14:14 web01 sshd[2107]: Failed password for invalid user oracle from 203.0.113.45 port 50007 ssh2
+Dec 26 09:14:18 web01 sshd[2108]: Failed password for root from 203.0.113.45 port 50008 ssh2
+Dec 26 09:14:22 web01 sshd[2109]: Failed password for invalid user ubuntu from 203.0.113.45 port 50009 ssh2
+Dec 26 09:14:26 web01 sshd[2110]: Failed password for invalid user admin from 203.0.113.45 port 50010 ssh2
+Dec 26 09:14:30 web01 sshd[2111]: Failed password for invalid user guest from 203.0.113.45 port 50011 ssh2
+Dec 26 09:14:34 web01 sshd[2112]: Failed password for root from 203.0.113.45 port 50012 ssh2
+Dec 26 09:14:38 web01 sshd[2113]: Failed password for invalid user postgres from 203.0.113.45 port 50013 ssh2
+Dec 26 09:14:42 web01 sshd[2114]: Failed password for root from 203.0.113.45 port 50014 ssh2
+Dec 26 09:14:46 web01 sshd[2115]: Failed password for invalid user admin from 203.0.113.45 port 50015 ssh2
+Dec 26 10:02:00 web01 sshd[2116]: Failed password for deploy from 198.51.100.7 port 50016 ssh2
+Dec 26 10:02:05 web01 sshd[2117]: Failed password for deploy from 198.51.100.7 port 50017 ssh2
+Dec 26 10:02:10 web01 sshd[2118]: Failed password for deploy from 198.51.100.7 port 50018 ssh2
+Dec 26 10:02:15 web01 sshd[2119]: Failed password for deploy from 198.51.100.7 port 50019 ssh2
+Dec 26 10:02:20 web01 sshd[2120]: Failed password for deploy from 198.51.100.7 port 50020 ssh2
+Dec 26 10:02:25 web01 sshd[2121]: Failed password for deploy from 198.51.100.7 port 50021 ssh2
+Dec 26 10:02:30 web01 sshd[2122]: Failed password for deploy from 198.51.100.7 port 50022 ssh2
+Dec 26 10:02:35 web01 sshd[2123]: Failed password for deploy from 198.51.100.7 port 50023 ssh2
+Dec 26 10:02:40 web01 sshd[2124]: Failed password for deploy from 198.51.100.7 port 50024 ssh2
+Dec 26 10:02:45 web01 sshd[2125]: Failed password for deploy from 198.51.100.7 port 50025 ssh2
+Dec 26 10:02:50 web01 sshd[2126]: Failed password for deploy from 198.51.100.7 port 50026 ssh2
+Dec 26 10:03:01 web01 sshd[2127]: Accepted password for deploy from 198.51.100.7 port 50027 ssh2
+Dec 26 11:00:30 web01 sshd[2128]: Failed password for alice from 192.0.2.77 port 50028 ssh2
+Dec 26 11:10:30 web01 sshd[2129]: Failed password for alice from 192.0.2.77 port 50029 ssh2
+Dec 26 11:20:30 web01 sshd[2130]: Failed password for alice from 192.0.2.77 port 50030 ssh2
+Dec 26 11:30:30 web01 sshd[2131]: Failed password for alice from 192.0.2.77 port 50031 ssh2
+Dec 26 11:40:30 web01 sshd[2132]: Failed password for alice from 192.0.2.77 port 50032 ssh2
+Dec 26 11:50:30 web01 sshd[2133]: Failed password for alice from 192.0.2.77 port 50033 ssh2
+Dec 26 12:00:30 web01 sshd[2134]: Failed password for alice from 192.0.2.77 port 50034 ssh2
+Dec 26 12:10:30 web01 sshd[2135]: Failed password for alice from 192.0.2.77 port 50035 ssh2
+Dec 26 12:20:30 web01 sshd[2136]: Failed password for alice from 192.0.2.77 port 50036 ssh2
+Dec 26 12:30:30 web01 sshd[2137]: Failed password for alice from 192.0.2.77 port 50037 ssh2
+Dec 26 12:50:00 web01 CRON[3001]: pam_unix(cron:session): session opened for user root
